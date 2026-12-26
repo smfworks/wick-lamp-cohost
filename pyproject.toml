@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wick"
+version = "0.1.0"
+description = "Wick: a Lamp podcast cohost capability (Lamp hackathon entry)"
+requires-python = ">=3.10"
+dependencies = ["physical-ai-sdk==0.1.113rc15"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["wick"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
